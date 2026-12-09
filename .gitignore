@@ -3,11 +3,12 @@
 # The firmware is Uniden's copyrighted property — bring your own (see docs).
 # ─────────────────────────────────────────────────────────────────────────
 *.bin
-*.zip
+#*.zip
+*.ZIP
 
 # Downloaded R7/R8 manuals kept in the repository root
-/R7*.pdf
-/R8*.pdf
+#R7*.pdf
+#R8*.pdf
 
 # Extracted / generated assets (derived from copyrighted firmware)
 decoded/
